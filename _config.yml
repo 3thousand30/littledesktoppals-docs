@@ -1,0 +1,21 @@
+theme: just-the-docs
+url: https://3thousand30.github.io
+baseurl: /littledesktoppals-docs
+search_enabled: true
+
+title: "Little Desktop Pals"
+description: "Little Desktop Pals - little cats and dogs that live on your Windows desktop. How it works, privacy policy and support."
+
+color_scheme: light
+
+nav_sort: order
+
+aux_links:
+  "Get on Microsoft Store": "https://apps.microsoft.com/detail/9N97B3HMR2GG"
+
+aux_links_new_tab: true
+
+
+footer_content: >
+  &copy; 2026 <a href="https://3thousand30.com">3thousand30</a> &mdash;
+  <a href="https://github.com/3thousand30/littledesktoppals-docs/issues">Support</a>
