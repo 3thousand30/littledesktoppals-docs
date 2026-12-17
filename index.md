@@ -21,6 +21,7 @@ Little Desktop Pals starts with one cat. Add more from the panel, up to **10 pal
 Every pal has:
 
 - **Its own name.** New pals get a name from a list, and you can change it at any time.
+- **Its own coat.** New pals arrive in a random coat, and you can choose another at any time. Cats come in ginger, grey tabby, brown tabby, cream, blue-grey and black; dogs in beagle, golden, chocolate, grey, cream, and black and tan.
 - **Its own personality.** Each pal is given one when it arrives and keeps it. Two cats can be very different cats. The panel shows each pal's personality in one word:
 
 | Word | What it means |
@@ -64,14 +65,14 @@ Click the **Little Desktop Pals** icon in the notification area of the taskbar t
 
 - **Pause**: stops all your pals where they are. Click it again to carry on.
 - **Your pals**: each with its name, kind and personality word, and how many you have out of 10.
-- **Rename**: click the pencil, or select a pal and press **F2**. Type the new name and press **Enter** to keep it or **Esc** to cancel.
+- **Edit a pal**: click the pencil, or select a pal and press **F2**. Type a new name, and click a colour dot under it to change the coat: the pal on your desktop changes straight away. Press **Enter** to keep the name or **Esc** to cancel the name change.
 - **Remove**: click **×** next to a pal, then confirm. You always keep at least one pal.
 - **Add a cat** and **Add a dog**: a new pal drops in from the top of the screen.
 - **Version** and **⋯**: the ⋯ menu has **Send feedback**, **Contact support**, **Rate on Microsoft Store** and **More from 3thousand30**.
 
 Right-click the icon for **Pause** (or **Resume**) and **Exit Little Desktop Pals**.
 
-The app remembers your pals, their names and whether it was paused.
+The app remembers your pals, their names and coats, and whether it was paused.
 
 ---
 

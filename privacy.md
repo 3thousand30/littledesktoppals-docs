@@ -40,7 +40,7 @@ So your pals can react to you and move around your desktop, the app looks at a f
 
 The app keeps one small settings file on your PC so it remembers your pals. It contains:
 
-- each pal's kind (cat or dog) and the name you gave it
+- each pal's kind (cat or dog), the name you gave it and its coat
 - a random number for each pal that sets its personality
 - whether the pals are paused
 
